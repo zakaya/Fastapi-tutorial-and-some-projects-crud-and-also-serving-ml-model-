@@ -1,0 +1,93 @@
+{
+    "1": {
+        "id": 1,
+        "name": "Joh",
+        "address": {
+            "additionalProp1": "string",
+            "additionalProp2": "string",
+            "additionalProp3": "string"
+        },
+        "email": "string",
+        "city": "Anytown",
+        "age": 30,
+        "gender": "male",
+        "allergies": [
+            "string"
+        ],
+        "height": 1.75,
+        "width": 0.5,
+        "bmi": 0.16
+    },
+    "2": {
+        "name": "zahir",
+        "city": "swat",
+        "age": "27",
+        "height": "6.6",
+        "width": "12",
+        "bmi": "52"
+    },
+    "3": {
+        "name": "sahil",
+        "city": "band",
+        "age": "20",
+        "height": "6.9",
+        "width": "14",
+        "bmi": "503"
+    },
+    "4": {
+        "name": "shahid",
+        "city": "bunir",
+        "age": "20",
+        "height": "6.1",
+        "width": "17",
+        "bmi": "54"
+    },
+    "5": {
+        "name": "zakir",
+        "city": "Najigram",
+        "age": "29",
+        "height": "6.3",
+        "width": "11",
+        "bmi": "56"
+    },
+    "6": {
+        "name": "tahir",
+        "city": "bunir",
+        "age": "25",
+        "height": "6",
+        "width": "16",
+        "bmi": "58"
+    },
+    "7": {
+        "name": "tahir",
+        "city": "bunir",
+        "age": "25",
+        "height": "6.1",
+        "width": "19",
+        "bmi": "23"
+    },
+    "8": {
+        "name": "tahir",
+        "city": "bunir",
+        "age": "25",
+        "height": "6",
+        "width": "11",
+        "bmi": "40"
+    },
+    "9": {
+        "name": "tahir",
+        "city": "bunir",
+        "age": "25",
+        "height": "6",
+        "width": "10",
+        "bmi": "80"
+    },
+    "10": {
+        "name": "tahir",
+        "city": "bunir",
+        "age": "25",
+        "height": "69",
+        "width": "11",
+        "bmi": "90"
+    }
+}
